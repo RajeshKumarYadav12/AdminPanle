@@ -1,0 +1,26 @@
+<nav class="navbar">
+  <div class="navbar-content">
+    <div class="navbar-brand">
+      <h2>Admin Panel</h2>
+    </div>
+
+    <div class="navbar-user" *ngIf="user">
+      <div class="user-menu-trigger" (click)="toggleUserMenu()">
+        <span class="user-avatar">{{ user.name.charAt(0).toUpperCase() }}</span>
+        <span class="user-name">{{ user.name }}</span>
+        <span class="dropdown-icon">▼</span>
+      </div>
+
+      <div class="user-menu" *ngIf="showUserMenu">
+        <a class="menu-item" href="#" (click)="$event.preventDefault()">
+          👤 Profile
+        </a>
+        <a class="menu-item" href="#" (click)="$event.preventDefault()">
+          ⚙️ Settings
+        </a>
+        <div class="menu-divider"></div>
+        <button class="menu-item logout" (click)="logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+</nav>
