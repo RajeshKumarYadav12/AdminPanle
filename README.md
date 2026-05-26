@@ -1,12 +1,12 @@
 # Admin Panel Application - Code Challenge Submission
 
-## Project Overview
+# Project Overview
 
 **Admin Panel** is a comprehensive full-stack web application built with **Angular 17.3+** and **Node.js/TypeScript** that implements a complete user authentication and management system with role-based access control. This application serves as a code challenge submission for the **Software Engineer - Intern** position at **NSQTech Private Limited**, demonstrating modern web development practices, clean code architecture, and professional UI/UX design.
 
 The application showcases advanced Angular framework features, RESTful API design with Node.js/Express, secure JWT-based authentication, asynchronous processing with simulated delays, and responsive UI components using Angular Material.
 
-## Code Challenge Requirements & Implementation
+# Code Challenge Requirements & Implementation
 
 This application fulfills all requirements from the NSQTech Code Challenge (Deadline: May 29, 2026):
 
@@ -21,28 +21,28 @@ This application fulfills all requirements from the NSQTech Code Challenge (Dead
 ✅ **Modular code architecture** - Feature modules (Auth, Dashboard, Admin) with shared services  
 ✅ **Creative design with clean architecture** - Modern gradient UI with responsive design and professional layouts
 
-## 🎯 Features## 🎯 Features
+# 🎯 Features## 🎯 Features
 
-### Authentication & Authorization
+# Authentication & Authorization
 
-- ✅ JWT-based authentication with secure token management
-- ✅ Role-based access control (General User & Admin roles)
-- ✅ Secure login page with email and password validation
-- ✅ HTTP interceptor for automatic JWT token attachment to requests
-- ✅ Route guards for protecting authenticated and admin-only pages
-- ✅ Password hashing using bcryptjs for enhanced security
-- ✅ Session persistence across page refreshes
+✅ JWT-based authentication with secure token management
+✅ Role-based access control (General User & Admin roles)
+✅ Secure login page with email and password validation
+✅ HTTP interceptor for automatic JWT token attachment to requests
+✅ Route guards for protecting authenticated and admin-only pages
+✅ Password hashing using bcryptjs for enhanced security
+✅ Session persistence across page refreshes
 
-### Dashboard (General User)
+## Dashboard (General User)
 
-- ✅ Personalized welcome message with user greeting
-- ✅ Comprehensive user profile information display (name, email, role, status)
-- ✅ Records table with pagination (5 records per page)
-- ✅ Responsive design optimized for mobile, tablet, and desktop
-- ✅ Loading skeleton placeholders during async data fetching
-- ✅ Search functionality to filter records
+✅ Personalized welcome message with user greeting
+✅ Comprehensive user profile information display (name, email, role, status)
+✅ Records table with pagination (5 records per page)
+✅ Responsive design optimized for mobile, tablet, and desktop
+✅ Loading skeleton placeholders during async data fetching
+✅ Search functionality to filter records
 
-### Admin Panel
+## Admin Panel
 
 - ✅ Complete user management system (Create, Read, Update, Delete)
 - ✅ User role assignment (Admin or General User)
@@ -52,7 +52,7 @@ This application fulfills all requirements from the NSQTech Code Challenge (Dead
 - ✅ Modal forms for user creation and editing
 - ✅ Confirmation dialogs for destructive actions (delete operations)
 
-### API Features
+## API Features
 
 - ✅ Async delay mechanism (1000-1200ms) simulating real API processing
 - ✅ Loading spinners and skeleton loaders for visual feedback
@@ -61,7 +61,7 @@ This application fulfills all requirements from the NSQTech Code Challenge (Dead
 - ✅ Error handling with user-friendly messages
 - ✅ RESTful API design following best practices
 
-### UI/UX Excellence
+## UI/UX Excellence
 
 - ✅ Professional dark gradient design with modern aesthetics
 - ✅ Fully responsive layout (mobile, tablet, desktop)
@@ -71,9 +71,9 @@ This application fulfills all requirements from the NSQTech Code Challenge (Dead
 - ✅ Color-coded status badges and indicators
 - ✅ Angular Material components for consistent design
 
-## 💻 Technology Stack
+# 💻 Technology Stack
 
-### Frontend
+## Frontend
 
 - **Framework**: Angular 17.3.12 - Latest Angular framework
 - **Language**: TypeScript 5.4.5 - Typed JavaScript for robust code
@@ -85,7 +85,7 @@ This application fulfills all requirements from the NSQTech Code Challenge (Dead
 - **Charts**: ng2-charts & Chart.js - Data visualization
 - **Notifications**: ngx-toastr 18.0.0 - Toast message system
 
-### Backend
+## Backend
 
 - **Runtime**: Node.js with TypeScript 5.3.2
 - **Framework**: Express.js 4.18.2 - Lightweight web server
@@ -95,11 +95,11 @@ This application fulfills all requirements from the NSQTech Code Challenge (Dead
 - **Validation**: express-validator 7.0.0 - Input validation
 - **CORS**: cors 2.8.5 - Cross-Origin Resource Sharing
 
-## 🏗️ Comprehensive Project Structure## 🏗️ Comprehensive Project Structure
+# 🏗️ Comprehensive Project Structure## 🏗️ Comprehensive Project Structure
 
-### Frontend Directory (Angular 17)
+# Frontend Directory (Angular 17)
 
-```
+
 frontend/
 ├── src/
 │   ├── index.html                    # Main HTML entry point
@@ -168,11 +168,10 @@ frontend/
 ├── package.json                      # Dependencies and scripts
 ├── tsconfig.json                     # TypeScript configuration
 └── README.md                         # Frontend documentation
-```
 
-### Backend Directory (Node.js/Express)
 
-```
+# Backend Directory (Node.js/Express)
+
 backend/
 ├── src/
 │   ├── index.ts                      # Express server initialization
@@ -204,9 +203,9 @@ backend/
 └── README.md                         # Backend documentation
 ```
 
-## 🚀 Installation & Setup Instructions
+# 🚀 Installation & Setup Instructions
 
-### System Requirements
+## System Requirements
 
 - Node.js v16 or higher
 - npm or yarn package manager
@@ -216,19 +215,19 @@ backend/
 
 ### Backend Configuration
 
-#### Step 1: Navigate to Backend Directory
+## Step 1: Navigate to Backend Directory
 
 ```bash
 cd backend
 ```
 
-#### Step 2: Install Dependencies
+## Step 2: Install Dependencies
 
 ```bash
 npm install
 ```
 
-#### Step 3: Configure Environment Variables
+## Step 3: Configure Environment Variables
 
 Create a `.env` file in the `backend` directory with the following variables:
 
@@ -246,7 +245,7 @@ NODE_ENV=development
 MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/admin-panel
 ```
 
-#### Step 4: Seed the Database (Optional)
+## Step 4: Seed the Database (Optional)
 
 To populate the database with demo data:
 
@@ -254,7 +253,7 @@ To populate the database with demo data:
 npm run seed
 ```
 
-#### Step 5: Start the Backend Server
+## Step 5: Start the Backend Server
 
 **Development Mode:**
 
@@ -270,21 +269,21 @@ npm run build && npm start
 
 Backend will be available at `http://localhost:5000`
 
-### Frontend Configuration
+## Frontend Configuration
 
-#### Step 1: Navigate to Frontend Directory
+## Step 1: Navigate to Frontend Directory
 
 ```bash
 cd frontend
 ```
 
-#### Step 2: Install Dependencies
+## Step 2: Install Dependencies
 
 ```bash
 npm install
 ```
 
-#### Step 3: Configure API Endpoint (Optional)
+## Step 3: Configure API Endpoint (Optional)
 
 Update `src/environments/environment.ts`:
 
@@ -295,7 +294,7 @@ export const environment = {
 };
 ```
 
-#### Step 4: Start the Development Server
+## Step 4: Start the Development Server
 
 ```bash
 npm start
@@ -305,7 +304,7 @@ Frontend will be available at `http://localhost:4200` (automatically opens in br
 
 ## 🧪 Testing the Application
 
-### Demo Credentials for Testing
+## Demo Credentials for Testing
 
 **Admin Account:**
 
@@ -323,7 +322,7 @@ Password: user123
 Role: General User
 ```
 
-### Testing Workflow
+## Testing Workflow
 
 1. **Login Page Testing:**
    - Navigate to `http://localhost:4200/auth/login`
@@ -349,9 +348,9 @@ Role: General User
    - Verify admin-only routes deny general user access
    - Check JWT token in browser Network tab
 
-## 📊 API Endpoints Documentation
+# 📊 API Endpoints Documentation
 
-### Authentication Endpoints
+## Authentication Endpoints
 
 | Method | Endpoint             | Description                      | Protected |
 | ------ | -------------------- | -------------------------------- | --------- |
@@ -359,7 +358,7 @@ Role: General User
 | POST   | `/api/auth/login`    | User login with email & password | No        |
 | GET    | `/api/auth/me`       | Get current logged-in user       | Yes       |
 
-### User Management Endpoints
+## User Management Endpoints
 
 | Method | Endpoint             | Description                   | Protected | Admin Only |
 | ------ | -------------------- | ----------------------------- | --------- | ---------- |
@@ -370,7 +369,7 @@ Role: General User
 | DELETE | `/api/users/:id`     | Delete user from system       | Yes       | Yes        |
 | GET    | `/api/users/records` | Get user's records            | Yes       | No         |
 
-## 🔐 Security Implementation
+# 🔐 Security Implementation
 
 - ✅ **JWT Authentication** - Secure token-based authentication system
 - ✅ **Password Hashing** - bcryptjs for secure password storage
@@ -380,16 +379,16 @@ Role: General User
 - ✅ **Input Validation** - Both client-side (Angular) and server-side (Express)
 - ✅ **Error Handling** - Comprehensive error messages without exposing sensitive data
 
-## 🎓 Code Architecture Highlights
+# 🎓 Code Architecture Highlights
 
-### Modular Design Pattern
+## Modular Design Pattern
 
 - **Feature Modules**: Auth, Dashboard, and Admin are separate feature modules
 - **Shared Module**: Common components and services
 - **Lazy Loading**: Routes configured for lazy-loaded modules
 - **Single Responsibility**: Each service handles one domain
 
-### Service-Oriented Architecture
+## Service-Oriented Architecture
 
 ```
 AuthService        → Handles login/register/logout
@@ -397,21 +396,21 @@ UserService        → Manages user API calls
 ToastService       → Centralizes notifications
 ```
 
-### Reactive Programming (RxJS)
+## Reactive Programming (RxJS)
 
 - Observable-based data streams
 - Operators for data transformation
 - Subject usage for inter-component communication
 - Async pipe in templates for automatic subscription management
 
-### Form Validation
+## Form Validation
 
 - Reactive Forms for advanced validation
 - Custom validators for business logic
 - Real-time validation feedback
 - Password confirmation validation
 
-## 📈 Performance Features
+# 📈 Performance Features
 
 - **Lazy Loading**: Feature modules load on-demand
 - **Change Detection**: OnPush strategy for optimized rendering
@@ -419,9 +418,9 @@ ToastService       → Centralizes notifications
 - **Skeleton Loaders**: Better UX than spinners during loading
 - **Async Delay Simulation**: Real-world API processing demonstration
 
-## 🚢 Building for Production
+# 🚢 Building for Production
 
-### Frontend Build
+## Frontend Build
 
 ```bash
 cd frontend
@@ -430,7 +429,7 @@ ng build --configuration production
 
 Output is in `dist/admin-panel-frontend` directory.
 
-### Backend Build
+## Backend Build
 
 ```bash
 cd backend
@@ -440,7 +439,7 @@ NODE_ENV=production npm start
 
 ## 📝 Environment-Specific Configuration
 
-### Development Environment (`.env`)
+## Development Environment (`.env`)
 
 ```
 PORT=5000
@@ -458,7 +457,7 @@ JWT_SECRET=production_secret_key_change_this
 NODE_ENV=production
 ```
 
-## 🌟 Key Learning Outcomes
+# 🌟 Key Learning Outcomes
 
 This project demonstrates:
 
@@ -494,7 +493,7 @@ This project demonstrates:
 - Loading state indicators
 - User feedback systems
 
-## 📋 Evaluation Criteria Fulfillment
+# 📋 Evaluation Criteria Fulfillment
 
 | Criterion                            | Status | Implementation                            |
 | ------------------------------------ | ------ | ----------------------------------------- |
@@ -504,7 +503,7 @@ This project demonstrates:
 | Clean code architecture              | ✅     | Modular structure, SOLID principles       |
 | Original code (not copied)           | ✅     | Custom implementation from scratch        |
 
-## 🔄 CI/CD Considerations
+# 🔄 CI/CD Considerations
 
 For production deployment:
 
@@ -513,14 +512,14 @@ For production deployment:
 3. **Database**: Use MongoDB Atlas for managed MongoDB service
 4. **Environment Secrets**: Use CI/CD platform's secret management
 
-## 📞 Support & Documentation
+# 📞 Support & Documentation
 
 For detailed component-level documentation, refer to individual README files:
 
 - `backend/README.md` - Backend API documentation
 - `frontend/README.md` - Frontend component guide
 
-## 📄 License & Submission
+# 📄 License & Submission
 
 **Project Status**: Code Challenge Submission Complete  
 **Submission Date**: May 26, 2026  
@@ -532,5 +531,3 @@ For detailed component-level documentation, refer to individual README files:
 ---
 
 **Built with ❤️ for the NSQTech Code Challenge - Demonstrating professional-grade full-stack development practices**
-#   A d m i n P a n l e  
- 
